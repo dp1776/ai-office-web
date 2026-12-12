@@ -722,8 +722,7 @@
     if (!isConfigured()) {
       show(el.googleButton, false);
       el.loginStatus.textContent =
-        "config.js 에 GOOGLE_CLIENT_ID 와 RELAY_BASE_URL 을 먼저 넣어 주세요.";
-      el.loginStatus.classList.add("is-error");
+        "아직 설정 전이에요 · config.js 에 Google 클라이언트 ID 와 Render 주소를 넣으면 로그인 버튼이 나타납니다.";
       return;
     }
 
